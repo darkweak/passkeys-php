@@ -1,0 +1,13 @@
+{
+    "name": "demo/auth",
+    "description": "Démos pédagogiques pour la conférence : Mots de passe, SSO et Passkeys (PHP)",
+    "require": {
+        "php": ">=8.4",
+        "symfony/password-hasher": "^7.0",
+        "league/oauth2-client": "^2.7",
+        "web-auth/webauthn-lib": "^5.0"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

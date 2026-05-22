@@ -1,0 +1,18 @@
+{
+    frankenphp
+    debug
+    # auto_https off
+}
+
+# Site légitime
+localhost {
+    root * /var/www/public
+    php_server
+}
+
+# Site « phishing » : même backend, hostname différent.
+# Sert à montrer que les passkeys refusent de signer pour cette origine.
+http://phishing.localhost {
+    root * /var/www/public
+    php_server
+}

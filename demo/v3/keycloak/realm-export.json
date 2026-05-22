@@ -1,0 +1,62 @@
+{
+  "realm": "demo",
+  "enabled": true,
+  "registrationAllowed": true,
+  "loginTheme": "keycloak",
+  "clients": [
+    {
+      "clientId": "php-app",
+      "enabled": true,
+      "publicClient": false,
+      "secret": "php-app-secret",
+      "redirectUris": [
+        "http://localhost/v3/callback.php"
+      ],
+      "webOrigins": [
+        "http://localhost"
+      ],
+      "directAccessGrantsEnabled": false,
+      "standardFlowEnabled": true,
+      "protocol": "openid-connect",
+      "attributes": {
+        "post.logout.redirect.uris": "http://localhost/v3/login.php",
+        "pkce.code.challenge.method": "S256"
+      }
+    }
+  ],
+  "users": [
+    {
+      "username": "alice",
+      "email": "alice@example.com",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Alice",
+      "lastName": "Demo",
+      "credentials": [
+        { "type": "password", "value": "Password1!", "temporary": false }
+      ]
+    },
+    {
+      "username": "bob",
+      "email": "bob@example.com",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Bob",
+      "lastName": "Demo",
+      "credentials": [
+        { "type": "password", "value": "7$kRm!Lp9-qVxZ2", "temporary": false }
+      ]
+    },
+    {
+      "username": "carol",
+      "email": "carol@example.com",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Carol",
+      "lastName": "Demo",
+      "credentials": [
+        { "type": "password", "value": "12345", "temporary": false }
+      ]
+    }
+  ]
+}
